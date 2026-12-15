@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>sarif-merge</AssemblyName>
+    <RootNamespace>SarifMerge</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>sarif-merge</ToolCommandName>
+    <PackageId>SarifMerge</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Aryan</Authors>
+    <Description>Merge SARIF logs from several scanners, collapse duplicate findings, diff against a baseline and gate CI on new ones.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
