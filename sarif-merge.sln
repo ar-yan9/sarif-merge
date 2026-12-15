@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7CD1E205-56FE-46DF-B45D-100D0F7E45EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SarifMerge", "src\SarifMerge\SarifMerge.csproj", "{1489D765-D732-4DEF-8597-D18260B10143}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{DFC5B09F-F5AA-4FBB-B10D-7F165E66CEC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SarifMerge.Tests", "tests\SarifMerge.Tests\SarifMerge.Tests.csproj", "{11177CCA-CFBF-44E3-B8BA-229A0D45946A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1489D765-D732-4DEF-8597-D18260B10143}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1489D765-D732-4DEF-8597-D18260B10143}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1489D765-D732-4DEF-8597-D18260B10143}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1489D765-D732-4DEF-8597-D18260B10143}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11177CCA-CFBF-44E3-B8BA-229A0D45946A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11177CCA-CFBF-44E3-B8BA-229A0D45946A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11177CCA-CFBF-44E3-B8BA-229A0D45946A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11177CCA-CFBF-44E3-B8BA-229A0D45946A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1489D765-D732-4DEF-8597-D18260B10143} = {7CD1E205-56FE-46DF-B45D-100D0F7E45EC}
+		{11177CCA-CFBF-44E3-B8BA-229A0D45946A} = {DFC5B09F-F5AA-4FBB-B10D-7F165E66CEC2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ ubuntu-latest, windows-latest ]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Build
+        run: dotnet build --configuration Release
+
+      - name: Test
+        run: dotnet test --configuration Release --no-build
+
+      - name: Gate trips on the example logs
+        if: runner.os == 'Linux'
+        run: |
+          set +e
+          dotnet run --project src/SarifMerge --configuration Release --no-build -- \
+            examples/codeql.sarif examples/secrets.sarif \
+            --strip-root /home/runner/work/shop/shop --fail-on warning
+          status=$?
+          echo "exit status: $status"
+          if [ "$status" -ne 1 ]; then
+            echo "expected the gate to exit 1, got $status"
+            exit 1
+          fi
